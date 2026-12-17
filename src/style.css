@@ -1,0 +1,137 @@
+:root {
+  /* Overwritten from Owlbear's theme once the SDK is ready. */
+  --text: #fff;
+  --text-muted: rgba(255, 255, 255, 0.7);
+  --accent: #bb99ff;
+  --accent-text: #000;
+  color-scheme: dark;
+  font-family: Roboto, system-ui, sans-serif;
+  font-size: 14px;
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  /* Transparent so Owlbear's own popover background shows through. */
+  background: transparent;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field > span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+select {
+  font: inherit;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.toggle {
+  display: flex;
+}
+
+.toggle button {
+  flex: 1;
+  font: inherit;
+  padding: 6px 8px;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--text-muted);
+  cursor: pointer;
+}
+
+.toggle button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.toggle button:last-child {
+  border-radius: 0 6px 6px 0;
+  border-left: none;
+}
+
+.toggle button.active {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.toggle button:disabled {
+  cursor: default;
+}
+
+.toggle button:disabled:not(.active) {
+  opacity: 0.45;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-align: left;
+  padding-bottom: 4px;
+}
+
+td {
+  padding: 3px 0;
+}
+
+.swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+}
+
+/* Keep in step with BAND_COLORS in obr.ts. */
+.band-pointBlank .swatch,
+.band-reach .swatch {
+  background: #8c4beb;
+}
+.band-short .swatch {
+  background: #198de6;
+}
+.band-medium .swatch {
+  background: #6cbf15;
+}
+.band-long .swatch {
+  background: #deaa19;
+}
+
+p {
+  margin: 0;
+}
+
+.muted,
+.notice {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.notice {
+  padding: 14px;
+}
+
+.error {
+  font-size: 12px;
+  color: #f85149;
+}

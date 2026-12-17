@@ -1,0 +1,8 @@
+{
+  "name": "Hyperborea Range Bands",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Press and hold a token to see a missile weapon's short, medium and long range bands (Hyperborea 3E).",
+  "icon": "/hyp3e-ranges/icon.svg",
+  "background_url": "/hyp3e-ranges/background.html"
+}
