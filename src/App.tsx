@@ -122,7 +122,7 @@ export function App() {
                 disabled={!isGm}
                 onClick={() => onSettingChange(option)}
               >
-                {option === "indoor" ? "Indoor (feet)" : "Outdoor (yards)"}
+                {option === "indoor" ? "Indoor (feet)" : "Outdoor (×3)"}
               </button>
             ))}
           </div>
